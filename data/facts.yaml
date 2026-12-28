@@ -1,0 +1,131 @@
+# DC Business facts file
+#
+# Every fee, deadline, time limit and rule the plugin states lives here, with its proof.
+# Skills never type these values on their own. A skill line that states a value carries a
+# tag like [fact: dlcp.llc_filing_fee], and scripts/check_facts.py checks that the value on
+# that line matches this file.
+#
+# Fields
+#   id            unique, lowercase, dotted (agency.short_name)
+#   value         the value exactly as the plugin may state it
+#   meaning       one plain sentence
+#   applies_to    which rung or skill folder uses it
+#   source_url    the official public page
+#   evidence      private evidence files (screenshot, PDF, recording + timestamp). Paths are
+#                 relative to the private evidence folder, never shipped publicly.
+#   verified_on   YYYY-MM-DD the value was checked against the evidence
+#   verified_by   who checked it
+#   status        verified | needs_human_review | unverified
+#   recheck_by    YYYY-MM-DD; the checker fails after this date
+#
+# A fact is not usable in a release until status is "verified" and a person has signed it.
+
+facts:
+
+  - id: dlcp.llc_filing_fee
+    value: "$99.00"
+    meaning: BOSS filing fee for Articles of Organization, domestic LLC.
+    applies_to: dc-register-business
+    source_url: https://dlcp.dc.gov/page/dlcp-license-corporate-filing-fees
+    evidence:
+      - Step1_Register_Business/28-registration-llc-beneficial-owner-overview.png
+      - Step1_Register_Business/DLCP-License-Corporate-Filing-Fees.pdf
+    verified_on: 2026-12-28
+    verified_by: Claude (screenshot checked); awaiting human sign-off
+    status: needs_human_review
+    recheck_by: 2027-03-31
+
+  - id: boss.standard_approval_time
+    value: "5 business days"
+    meaning: BOSS says standard entity filings are typically approved in this time; ACH or eCheck payments carry an extra 5-day processing time.
+    applies_to: dc-register-business
+    source_url: https://boss.dc.gov
+    evidence:
+      - Step1_Register_Business/12-registration-llc-future-date-choice.png
+    verified_on: 2026-12-28
+    verified_by: Claude (screenshot checked; OCR text said 6, image says 5); awaiting human sign-off
+    status: needs_human_review
+    recheck_by: 2027-03-31
+
+  - id: boss.future_effective_date_window
+    value: "5 to 90 days"
+    meaning: In BOSS, a future effective date for an LLC must be between 5 and 90 days from today. The paper DLC-1 form says up to 90 days; BOSS governs online filings.
+    applies_to: dc-register-business
+    source_url: https://boss.dc.gov
+    evidence:
+      - Step1_Register_Business/12-registration-llc-future-date-choice.png
+      - Step1_Register_Business/DLC-1-Articles-of-Organization.pdf
+    verified_on: 2026-12-28
+    verified_by: Claude (screenshot checked); awaiting human sign-off
+    status: needs_human_review
+    recheck_by: 2027-03-31
+
+  - id: boss.trade_name_fee
+    value: "$55.00"
+    meaning: BOSS filing fee for a Trade Name Registration.
+    applies_to: dc-register-business
+    source_url: https://dlcp.dc.gov/page/dlcp-license-corporate-filing-fees
+    evidence:
+      - Step1_Register_Business/07-registration-trade-name-type.png
+    verified_on: null
+    verified_by: Dot capture note only; not yet checked against the image
+    status: unverified
+    recheck_by: 2027-03-31
+
+  - id: dlcp.biennial_report_fee
+    value: "$300"
+    meaning: Biennial report fee for a for-profit entity.
+    applies_to: dc-register-business
+    source_url: https://dlcp.dc.gov/page/dlcp-license-corporate-filing-fees
+    evidence:
+      - Step1_Register_Business/DLCP-License-Corporate-Filing-Fees.pdf
+    verified_on: 2026-12-28
+    verified_by: Claude (official page fetched); awaiting human sign-off
+    status: needs_human_review
+    recheck_by: 2027-03-31
+
+  - id: dlcp.biennial_report_late_fee
+    value: "$100"
+    meaning: Late fee for a for-profit entity's biennial report filed after April 1 of the year due.
+    applies_to: dc-register-business
+    source_url: https://dlcp.dc.gov/page/dlcp-license-corporate-filing-fees
+    evidence:
+      - Step1_Register_Business/DLCP-License-Corporate-Filing-Fees.pdf
+    verified_on: 2026-12-28
+    verified_by: Claude (official page fetched); awaiting human sign-off
+    status: needs_human_review
+    recheck_by: 2027-03-31
+
+  - id: dlcp.general_bbl_fees
+    value: ["$49", "$99", "$198", "6 months", "2 years", "4 years"]
+    meaning: General business license fees for 6 months, 2 years and 4 years.
+    applies_to: dc-business-license
+    source_url: https://dlcp.dc.gov/page/dlcp-license-corporate-filing-fees
+    evidence:
+      - Step1_Register_Business/DLCP-License-Corporate-Filing-Fees.pdf
+    verified_on: 2026-12-28
+    verified_by: Claude (official page fetched); awaiting human sign-off
+    status: needs_human_review
+    recheck_by: 2027-03-31
+
+  - id: dslbd.cbe_processing_time
+    value: "45 business days"
+    meaning: CBE certification can take up to this long after submission; DSLBD does not expedite.
+    applies_to: dc-cbe-certification
+    source_url: https://dslbd.dc.gov/page/cbe-certification-frequently-asked-questions-faqs
+    evidence: []
+    verified_on: 2026-12-28
+    verified_by: Claude (official page fetched); awaiting human sign-off
+    status: needs_human_review
+    recheck_by: 2027-03-31
+
+  - id: dslbd.cbe_validity
+    value: "three years"
+    meaning: Businesses are certified as CBEs for three years.
+    applies_to: dc-cbe-certification
+    source_url: https://dslbd.dc.gov/page/cbe-certification-frequently-asked-questions-faqs
+    evidence: []
+    verified_on: 2026-12-28
+    verified_by: Claude (official page fetched); awaiting human sign-off
+    status: needs_human_review
+    recheck_by: 2027-03-31
