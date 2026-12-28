@@ -1,0 +1,14 @@
+{
+  "name": "dcbusiness",
+  "description": "Valet Elements tools for Washington, DC small businesses.",
+  "owner": {
+    "name": "Valet Elements LLC"
+  },
+  "plugins": [
+    {
+      "name": "dcbusiness",
+      "source": "./plugins/dcbusiness",
+      "description": "DC Business: walks a DC owner from registering the business to the DC Supply Schedule, one official step at a time."
+    }
+  ]
+}
