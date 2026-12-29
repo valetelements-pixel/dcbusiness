@@ -19,7 +19,7 @@ Every fee, deadline and time frame the plugin gives comes from an official DC go
 
 ## Privacy and data
 
-The plugin contains only instructions, reference text and a spreadsheet template. It runs no code, connects to no servers and sends no data anywhere. The plugin itself runs no code and sends nothing anywhere. What you type is handled like any other Claude conversation.
+The plugin contains only instructions, reference text and a spreadsheet template. It runs no code, connects to no servers and sends nothing anywhere. What you type is handled like any other Claude conversation.
 
 ## About
 
