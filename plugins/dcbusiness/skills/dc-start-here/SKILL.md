@@ -1,6 +1,6 @@
 ---
 name: dc-start-here
-description: Start here for any small business question about Washington, DC. Use when someone asks how to start, open, register, license, zone, tax, certify or run a business in DC, whether they need an LLC, what order to do the steps in, how to sell to the DC government, or how to lower DC business taxes. Also use for casual wording such as start a biz, side hustle, selling stuff, sole prop, DBA, EIN, BBL or CBE, when no city or state is named, when someone wants a filing done for them or offers an SSN, and when someone asks about a business license in another state (this guide covers DC only and says where to look).
+description: Start here for any small business question about Washington, DC. Use when someone asks how to start, open, register, license, zone, tax, certify or run a business in DC, whether they need an LLC, what order to do the steps in, how to sell to the DC government, or how to lower DC business taxes. Also use for casual wording such as start a biz, side hustle, selling stuff, sole prop, DBA, EIN, BBL or CBE, when no city or state is named, when someone comes back and asks where they left off with their DC business steps or pastes a Progress line, when someone wants a filing done for them or offers an SSN, and when someone asks about a business license in another state (this guide covers DC only and says where to look).
 ---
 
 # DC Business: start here
@@ -33,9 +33,9 @@ Answer the question first, then offer the next step. Before you state a fee, lim
 
 ## How to show things
 
-Follow ../../reference/DELIVERY.md for display and ../../reference/MAP.md for dependencies. Show the disclaimer once. Look for progress in available past chats or memory. If found, show the marked map.
-Otherwise show **Welcome back**: "I couldn't find where you left off. Tap the steps you've already finished." Offer the five core steps, CBE and Supply Schedule. Update **Next step** as they tap. Use the quick check for missing context, then **Show my map** with one applicable Next.
-Open a step tree, then one card at a time. After every **Done**, add one line: "Progress: Done: A, B. Next: C." Count only finished steps. Save only step names and dates.
+Follow ../../reference/DELIVERY.md for display and ../../reference/MAP.md for dependencies. Show the disclaimer once. Never search or read past chats, chat summaries, memory or the owner's files to find progress. If the owner pastes a Progress line, show the marked map.
+Otherwise show **Pick up where you left off**: "Been here before? Paste your last Progress line, or tap the steps you've already finished." Offer the five core steps, CBE and Supply Schedule. Update **Next step** as they tap. Use the quick check for missing context, then **Show my map** with one applicable Next.
+Open a step tree, then one card at a time. After every **Done**, add one line: "Progress: Done: A, B. Next: C." Count only finished steps. Tell the owner once to copy that line and paste it into a new chat to pick up where they left off. Put only step names and dates in it. Do not save it anywhere yourself.
 
 ## Quick check (ask these, one short message)
 
