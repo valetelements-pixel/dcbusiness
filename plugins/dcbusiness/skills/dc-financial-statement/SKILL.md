@@ -15,7 +15,7 @@ No official DC template, line items, accounting method, reporting period, signat
 "This organizes numbers you give me from your own records. It isn't tax, accounting or legal advice, an audit, or a CPA statement. Check every figure. Never estimate or make up a number; leave a line blank if you don't have it."
 
 ## How to deliver
-Use the template workbook in assets/DC-Business-Financial-Statement-Template.xlsx: tabs Start Here, Balance Sheet, Profit and Loss, Fixed Assets. In Claude, give it as a spreadsheet the owner can edit and export to PDF (Claude's sheet format when available, otherwise the .xlsx). Fill only cells the owner answered. Formulas calculate totals, net book value, net profit, the Assets = Liabilities + Equity check, and the 90-day check.
+Build the workbook from layout.md in this skill's folder. Read it first, and use its tabs, labels, cells and formulas exactly: Start Here, Balance Sheet, Profit and Loss, Fixed Assets. In Claude, give it as a spreadsheet the owner can edit and export to PDF (Claude's sheet format when available, otherwise an .xlsx). If you can't make a spreadsheet, show the same tabs as tables in the chat. Fill only cells the owner answered. Formulas calculate totals, net book value, net profit, the Assets = Liabilities + Equity check, and the 90-day check.
 
 ## Intake: one card at a time, simple layout with the questions folded
 Never ask for account numbers, tax IDs or bank logins. Totals only.

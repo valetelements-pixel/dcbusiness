@@ -6,6 +6,15 @@ DC Business walks Washington, DC small business owners step by step through doin
 
 Start by asking Claude for help starting or growing a business in DC. The plugin shows a map of the steps, what each step needs first, and then one screen at a time from the real government portal, with the questions you will be asked.
 
+## Try asking
+
+- "Help me get my business set up in DC."
+- "Do I need a permit to run my business from my DC home?"
+- "What do I need for a Certificate of Clean Hands?"
+- "Help me build a financial statement for my CBE application."
+
+To pick up where you left off in a new chat, paste the last "Progress" line Claude gave you.
+
 ## Built on official sources
 
 Every fee, deadline and time frame the plugin gives comes from an official DC government or IRS page, was checked against a saved copy of that page, and was approved by a person before release. Each answer points you to the official source. Requirements change, so confirm with the agency before you pay or file.
@@ -19,7 +28,7 @@ Every fee, deadline and time frame the plugin gives comes from an official DC go
 
 ## Privacy and data
 
-The plugin contains only instructions, reference text and a spreadsheet template. It runs no code, connects to no servers and sends nothing anywhere. What you type is handled like any other Claude conversation.
+The plugin contains only instructions, reference text and an icon. It runs no code, connects to no servers and sends nothing anywhere. It tells Claude not to search your past chats or memory. What you type is handled like any other Claude conversation.
 
 ## About
 
