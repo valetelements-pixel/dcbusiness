@@ -8,7 +8,7 @@
     {
       "name": "dcbusiness",
       "source": "./plugins/dcbusiness",
-      "description": "DC Business: walks a DC owner from registering the business to the DC Supply Schedule, one official step at a time."
+      "description": "DC Business: guide from entity and tax registration through zoning, Clean Hands, licensing, certification, contracting, with optional compliance modules."
     }
   ]
 }

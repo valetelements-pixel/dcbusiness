@@ -1,7 +1,7 @@
 {
   "name": "dcbusiness",
   "version": "1.0.0",
-  "description": "DC Business: walks a Washington, DC small business owner from forming the business to the DC Supply Schedule: register the business, EIN and DC tax account, zoning, Basic Business License, Clean Hands, CBE certification, and the DC Supply Schedule. Points to official DC pages for every step; the owner files everything themselves.",
+  "description": "Step-by-step guide for Washington, DC small businesses: business registration, zoning, EIN and DC tax, Clean Hands, the Basic Business License, CBE certification and the DC Supply Schedule. Built on approved official sources; owners file everything themselves.",
   "author": {
     "name": "Valet Elements LLC",
     "email": "operations@valetelements.com",
@@ -16,5 +16,8 @@
     "DSLBD",
     "DC Supply Schedule",
     "small business"
-  ]
+  ],
+  "homepage": "https://valetelements.com",
+  "repository": "https://github.com/valetelements-pixel/dcbusiness",
+  "license": "SEE LICENSE IN LICENSE"
 }

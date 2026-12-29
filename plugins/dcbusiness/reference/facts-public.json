@@ -1,0 +1,508 @@
+{
+  "facts": [
+    {
+      "id": "dlcp.llc_filing_fee",
+      "value": "$99.00",
+      "meaning": "BOSS filing fee for Articles of Organization, domestic LLC.",
+      "applies_to": "dc-register-business",
+      "source_url": "https://dlcp.dc.gov/page/corporations-division-fees-limited-liability-company",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "boss.standard_approval_time",
+      "value": [
+        "5 business days",
+        "5 days"
+      ],
+      "meaning": "Standard BOSS approval is typically 5 business days. ACH/eCheck adds 5 days of processing before the filing enters the review queue.",
+      "applies_to": "dc-register-business",
+      "source_url": "https://boss.dc.gov",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "boss.future_effective_date_window",
+      "value": "5 to 90 days",
+      "meaning": "The captured domestic LLC screen allows a future date 5 to 90 days from today. Paper DLC-1 permits today or up to 90 days ahead. Confirm the current filing channel before choosing.",
+      "applies_to": "dc-register-business",
+      "source_url": "https://boss.dc.gov",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "boss.trade_name_fee",
+      "value": "$55.00",
+      "meaning": "BOSS filing fee for a Trade Name Registration.",
+      "applies_to": "dc-register-business",
+      "source_url": "https://dlcp.dc.gov/node/1620016",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dlcp.biennial_report_fee",
+      "value": "$300",
+      "meaning": "Biennial report fee for domestic and foreign LLCs; other entity types may differ.",
+      "applies_to": "dc-biennial-report",
+      "source_url": "https://dlcp.dc.gov/page/corporations-division-fees-limited-liability-company",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dlcp.biennial_report_late_fee",
+      "value": "$100",
+      "meaning": "Late fee shown for domestic and foreign LLC biennial reports; other entity types may differ.",
+      "applies_to": "dc-biennial-report",
+      "source_url": "https://dlcp.dc.gov/page/corporations-division-fees-limited-liability-company",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dlcp.general_bbl_fees",
+      "value": [
+        "$49",
+        "$99",
+        "$198",
+        "6 months",
+        "2 years",
+        "4 years"
+      ],
+      "meaning": "General Business license only. Pair $49 with 6 months, $99 with 2 years and $198 with 4 years.",
+      "applies_to": "dc-business-license",
+      "source_url": "https://dlcp.dc.gov/page/general-business",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dslbd.cbe_processing_time",
+      "value": "45 business days",
+      "meaning": "CBE certification can take up to this long after submission; DSLBD does not expedite.",
+      "applies_to": "dc-cbe-certification",
+      "source_url": "https://dslbd.dc.gov/page/cbe-certification-frequently-asked-questions-faqs",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dslbd.cbe_validity",
+      "value": "three years",
+      "meaning": "Businesses are certified as CBEs for three years.",
+      "applies_to": "dc-cbe-certification",
+      "source_url": "https://dslbd.dc.gov/page/cbe-certification-frequently-asked-questions-faqs",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dlcp.biennial_due",
+      "value": [
+        "April 1",
+        "two years"
+      ],
+      "meaning": "First BRA-25 due April 1 of calendar year after registration, then every two years on April 1.",
+      "applies_to": "dc-biennial-report",
+      "source_url": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dlcp.llc_good_standing_fee",
+      "value": "$50.00",
+      "meaning": "Domestic and foreign LLC certificate of good standing fee; other entities may differ.",
+      "applies_to": "dc-biennial-report",
+      "source_url": "https://dlcp.dc.gov/page/corporations-division-fees-limited-liability-company",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "irs.ein_free",
+      "value": "free",
+      "meaning": "Obtaining an EIN directly from the IRS is free.",
+      "applies_to": "dc-ein-and-dc-tax",
+      "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "irs.ein_domestic_methods",
+      "value": [
+        "online",
+        "fax",
+        "mail"
+      ],
+      "meaning": "Domestic applicants may apply online if eligible, by fax or by mail; IRS instructions say telephone is restricted to international applicants.",
+      "applies_to": "dc-ein-and-dc-tax",
+      "source_url": "https://www.irs.gov/instructions/iss4",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dob.hop_fees",
+      "value": [
+        "$36.30",
+        "$72.60"
+      ],
+      "meaning": "Fee schedule lists nonrefundable filing $36.30 and issuance $36.30, total $72.60 if both apply.",
+      "applies_to": "dc-zoning",
+      "source_url": "https://dob.dc.gov/page/building-permit-fee-schedule-0",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dob.coo_small_fee",
+      "value": "$82.50",
+      "meaning": "Certificate of Occupancy base $42 plus $33 filing, each with 10% additional fee, gives $82.50 at 5,000 sq ft or less; specialized situations differ.",
+      "applies_to": "dc-zoning",
+      "source_url": "https://dob.dc.gov/page/building-permit-fee-schedule-0",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dob.hop_renter_bill",
+      "value": "60 days",
+      "meaning": "Captured tenant branch asks for owner consent and a license or state ID. If the ID address differs, supply a residential utility bill from the 60 days before application. The ID or bill must show the property. Confirm with DOB because its public list differs.",
+      "applies_to": "dc-zoning",
+      "source_url": "https://dob.dc.gov/node/1616176",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "otr.clean_hands_limit",
+      "value": "$1,000",
+      "meaning": "OTR says denial when debt is more than $1,000 in fees, fines, taxes or penalties to OTR or DOES, or all required District returns have not been submitted.",
+      "applies_to": "dc-clean-hands",
+      "source_url": "https://otr.cfo.dc.gov/page/certificate-clean-hands",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "otr.clean_hands_lookback",
+      "value": "five years",
+      "meaning": "OTR describes a five-year lookback. It currently excludes traffic tickets, littering fines and unpaid child support from this check.",
+      "applies_to": "dc-clean-hands",
+      "source_url": "https://otr.cfo.dc.gov/page/certificate-clean-hands",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "otr.clean_hands_nonresident",
+      "value": "3 business days",
+      "meaning": "OTR says qualifying non-DC taxpayers without DC tax obligations receive response in three business days.",
+      "applies_to": "dc-clean-hands",
+      "source_url": "https://otr.cfo.dc.gov/page/certificate-clean-hands",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dlcp.bbl_renewal",
+      "value": "90 days",
+      "meaning": "DLCP says a BBL can be renewed in BOSS up to 90 days before expiration.",
+      "applies_to": "dc-business-license",
+      "source_url": "https://dlcp.dc.gov/BBLRenewalOverview",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dslbd.cbe_recertification",
+      "value": "90 days",
+      "meaning": "DES recertification opens 90 days before expiration.",
+      "applies_to": "dc-cbe-certification",
+      "source_url": "https://dslbd.dc.gov/page/returning-applicants",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dslbd.cbe_material_change",
+      "value": "30 calendar days",
+      "meaning": "During an active term report address and ownership changes, and other changes that may affect eligibility, to DSLBD within 30 calendar days of the change.",
+      "applies_to": "dc-cbe-certification",
+      "source_url": "https://dslbd.dc.gov/page/returning-applicants",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "ocp.dcss_workshop",
+      "value": "second Thursday, 10 AM to noon",
+      "meaning": "OCP describes a monthly virtual workshop for new vendors. Verify the date, time zone and enrollment before attending.",
+      "applies_to": "dc-supply-schedule",
+      "source_url": "https://ocp.dc.gov/page/mandatory-pre-application-workshop",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "ocp.dcss_sbe_setaside",
+      "value": "$250,000",
+      "meaning": "For contracts at or below the threshold, the rule favors qualified Schedule SBEs. Written findings can allow a qualified CBE if fewer than two SBEs can supply, or open competition when bids are believed at least 12% over likely market price. See section 2-218.45(b)-(d).",
+      "applies_to": "dc-supply-schedule",
+      "source_url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-218.45",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "ocp.dcss_category_gate",
+      "value": "Asks CBE status; Clean Hands check required",
+      "meaning": "The DCSS first page asks \"Is your business CBE certified?\" (Yes/No, CBE number) and says passing a Clean Hands check is required, using the FEIN or SSN. It does not show that CBE certification is required to join.",
+      "applies_to": "dc-supply-schedule",
+      "source_url": "https://dcssonline.ocp.dc.gov/",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "ocfo.difs_transition",
+      "value": "November 2, 2026",
+      "meaning": "OCFO dates DIFS procurement supplier registration, profile and invoice services to this transition. OCP separately confirms PASS remains for sourcing events, solicitation opportunities and bids.",
+      "applies_to": "dc-vendor-registration",
+      "source_url": "https://cfo.dc.gov/page/supplier-portal",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "ocfo.legacy_access_end",
+      "value": "September 30, 2027",
+      "meaning": "OCFO describes last legacy DC Vendor Portal historical invoice access date.",
+      "applies_to": "dc-vendor-registration",
+      "source_url": "https://cfo.dc.gov/page/supplier-portal",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "does.registration_purge",
+      "value": "20 days",
+      "meaning": "DOES live wizard states incomplete registrations are purged 20 days after application start date.",
+      "applies_to": "dc-employer-registration",
+      "source_url": "https://essp.does.dc.gov/",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dslbd.apex_age",
+      "value": "six months",
+      "meaning": "APEX readiness checklist asks for a business established for at least six months; this is not a general procurement eligibility rule.",
+      "applies_to": "dc-capability-statement",
+      "source_url": "https://dslbd.dc.gov/page/dc-apex-checklist",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "ocp.nigp_format",
+      "value": "seven digits",
+      "meaning": "OCP guidance describes seven-digit class/item/group format and restricts use of the copyrighted listing.",
+      "applies_to": "dc-nigp-codes",
+      "source_url": "https://ocp.dc.gov/es/page/nigp-commodity-codes",
+      "verified_on": "2026-12-28",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dslbd.cbe_financial_90_days",
+      "value": "90 days",
+      "meaning": "CBE financial statement (balance sheet, P&L, fixed asset inventory) must be current up to the 90-day period prior to application submission.",
+      "applies_to": [
+        "dc-financial-statement"
+      ],
+      "source_url": "https://dslbd.dc.gov/page/new-applicants",
+      "verified_on": "2026-12-29",
+      "status": "verified",
+      "recheck_by": "2027-06-29"
+    },
+    {
+      "id": "dob.hop_review_time",
+      "value": "24 hours",
+      "meaning": "DOB says review typically takes 24 hours for non-childcare HOP applications. DOB publishes no time for food or lodging HOPs.",
+      "applies_to": "dc-zoning",
+      "source_url": "https://dob.dc.gov/service/get-home-occupation-permit-1",
+      "verified_on": "2026-12-29",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dob.hop_childcare_inspection_scheduling",
+      "value": "72 hours",
+      "meaning": "DOB gives 72 hours to schedule a childcare HOP inspection. DOB publishes no total time to permit issuance.",
+      "applies_to": "dc-zoning",
+      "source_url": "https://dob.dc.gov/service/get-home-occupation-permit-1",
+      "verified_on": "2026-12-29",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "ocp.bid_registration_lead_time",
+      "value": "24 to 48 business hours before closing",
+      "meaning": "OCP says vendor registration must be completed 24 to 48 business hours BEFORE a solicitation's closing date and time. Bid notices come through OCP's sourcing system (eSourcing/PASS); DIFS is separate.",
+      "applies_to": "dc-vendor-registration",
+      "source_url": "https://ocp.dc.gov/vendor-registration",
+      "verified_on": "2026-12-29",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dslbd.cbe_no_change_recert",
+      "value": "no-change affidavit",
+      "meaning": "A CBE with no material change can recertify with a sworn no-change affidavit plus proof of Clean Hands and good standing, or authorization for DSLBD to confirm them. DSLBD may still ask for more documents in some categories.",
+      "applies_to": "dc-cbe-certification",
+      "source_url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-218.61",
+      "verified_on": "2026-12-29",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "boss.expedite_fees",
+      "value": [
+        "$50 (3-day), $100 (1-day)",
+        "$50",
+        "$100"
+      ],
+      "meaning": "DLCP Corporations Division expedite: $50 for 3-day service and $100 for 1-day service (by end of next business day). BOSS Review & Sign screen: only credit card payments can be expedited (no eCheck/ACH).",
+      "applies_to": "dc-register-business",
+      "source_url": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs",
+      "verified_on": "2026-12-29",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dlcp.bbl_late_penalties",
+      "value": [
+        "$75, $75, $200 ($350 total)",
+        "$75",
+        "$200",
+        "$350",
+        "1 to 30 days",
+        "31 days",
+        "6 months",
+        "1 day",
+        "9 months"
+      ],
+      "meaning": "Expired BBL penalties: $75 at 1 to 30 days; another $75 at 31 days to 6 months; another $200 at 6 months 1 day to 9 months; enforcement after 9 months.",
+      "applies_to": "dc-business-license",
+      "source_url": "https://dlcp.dc.gov/BBLRenewalOverview",
+      "verified_on": "2026-12-29",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dlcp.biennial_dissolution_ground",
+      "value": [
+        "5 months; 60-day cure",
+        "5 months",
+        "60 days"
+      ],
+      "meaning": "Domestic entity: not delivering the biennial report within 5 months after it is due is a ground for administrative dissolution, with 60 days to cure after notice. Not automatic on April 2. Foreign entities have a separate 60-day process.",
+      "applies_to": "dc-biennial-report",
+      "source_url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-106.01",
+      "verified_on": "2026-12-29",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "does.workers_comp_threshold",
+      "value": "1 or more employees",
+      "meaning": "DOES: an employer with one or more employees is required to have workers' compensation insurance coverage. Domestic workers have a separate 240-hours-per-quarter threshold.",
+      "applies_to": "dc-employer-registration",
+      "source_url": "https://does.dc.gov/sites/default/files/dc/sites/does/page_content/attachments/OWC_FAQs.pdf",
+      "verified_on": "2026-12-29",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dlcp.trade_name_no_entity_qualifier",
+      "value": "no LLC, Corp, LP",
+      "meaning": "DLCP: a trade name cannot include an entity qualifier such as LLC, Corp, LP; the word \"company\" is allowed. The FAQ does not list Inc by name.",
+      "applies_to": "dc-register-business",
+      "source_url": "https://dlcp.dc.gov/service/trade-name",
+      "verified_on": "2026-12-29",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dslbd.cbe_llc_operating_agreement",
+      "value": "required for LLCs",
+      "meaning": "For CBE certification, an LLC must submit a copy of its Operating Agreement (DSLBD sample checklist, marked sample only, 2022; prior wizard capture).",
+      "applies_to": "dc-cbe-certification",
+      "source_url": "https://dslbd.dc.gov/page/new-applicants",
+      "verified_on": "2026-12-29",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dlcp.bbl_registered_agent",
+      "value": "required for registered entities",
+      "meaning": "For a BBL, corporations, partnerships and LLCs must be registered and in good standing and must have a Registered Agent. Not a blanket rule for sole proprietors.",
+      "applies_to": "dc-business-license",
+      "source_url": "https://dlcp.dc.gov/page/business-licensing-faqs",
+      "verified_on": "2026-12-29",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "otr.fr500_registration",
+      "value": "FR-500",
+      "meaning": "New DC businesses register with OTR through the FR-500 New Business Registration on MyTax, including selecting sales and use tax where they will collect it.",
+      "applies_to": "dc-ein-and-dc-tax",
+      "source_url": "https://otr.cfo.dc.gov/page/new-business-registration",
+      "verified_on": "2026-12-29",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dlcp.foreign_registration_fee",
+      "value": [
+        "$220; good standing within 90 days",
+        "$220",
+        "90 days"
+      ],
+      "meaning": "Foreign for-profit registration statement is $220, and foreign registrations must upload a good standing certificate from the home jurisdiction dated within the last 90 days.",
+      "applies_to": "dc-register-business",
+      "source_url": "https://dlcp.dc.gov/page/corporations-division-fees-foreign-non-dc-entities",
+      "verified_on": "2026-12-29",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dlcp.general_business_sub_activities",
+      "value": "Pet Services; General Merchandise Sales; Secondhand Dealer A/B/C",
+      "meaning": "Live BOSS selector: General Sales and Services > General Business has a required multi-select sub-activity list that includes Pet Services and General Merchandise Sales (21 choices). Secondhand Dealer (Class A, B, C) is a separate activity under Public Safety Services. BOSS shows no fees or descriptions in these lists.",
+      "applies_to": "dc-business-license",
+      "source_url": "https://dlcp.dc.gov/page/general-business",
+      "verified_on": "2026-12-29",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    },
+    {
+      "id": "dccode.trade_name_must_register",
+      "value": "must register",
+      "meaning": "D.C. Code section 47-2855.02(a): a person who carries on, conducts, or transacts business in the District of Columbia under any trade name shall register that trade name with the Department. Subsection (a)(1) covers sole proprietorships and general partnerships.",
+      "applies_to": "dc-register-business",
+      "source_url": "https://code.dccouncil.gov/us/dc/council/code/sections/47-2855.02",
+      "verified_on": "2026-12-29",
+      "status": "verified",
+      "recheck_by": "2027-03-31"
+    }
+  ]
+}

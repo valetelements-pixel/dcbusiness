@@ -5,10 +5,12 @@ A Claude plugin from Valet Elements LLC that walks Washington, DC small business
 1. Register the business (BOSS)
 2. EIN and DC tax account (IRS, MyTax.DC.gov)
 3. Zoning (Home Occupation Permit or Certificate of Occupancy)
-4. Basic Business License (BOSS)
-5. Certificate of Clean Hands (MyTax.DC.gov)
+4. Clean Hands compliance and certificate (MyTax.DC.gov)
+5. Basic Business License (BOSS)
 6. CBE certification (DSLBD DES)
 7. DC Supply Schedule (OCP)
+
+Optional add-ons: PASS and DIFS vendor routes, DOES employer accounts, biennial reports and good standing, NIGP code selection, and capability statements/APEX.
 
 Every step points to the official DC page. The owner signs in and submits everything themselves.
 
@@ -19,10 +21,10 @@ Every step points to the official DC page. The owner signs in and submits everyt
 3. Install DC Business.
 4. Start a chat and type: "Help me get my business set up in DC."
 
-Updates pushed to this repository reach everyone who added it.
+Updates are published to this repository. Refresh or update the installed plugin in your Claude client if it does not update automatically. Installation and update behavior should be verified in the client.
 
 ## Notice
 
-Not legal or tax advice. Valet Elements LLC is not a law firm, accounting firm or government agency. Facts were checked against official pages on December 28, 2026.
+Not legal or tax advice. Valet Elements LLC is not a law firm, accounting firm or government agency. Fees, deadlines and time frames were checked against official sources in December 2026 and can change. Check the official pages before acting.
 
 Copyright 2026 Valet Elements LLC. All rights reserved.
