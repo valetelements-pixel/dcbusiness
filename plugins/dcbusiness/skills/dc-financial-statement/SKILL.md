@@ -3,6 +3,8 @@ name: dc-financial-statement
 description: Financial statement for a DC CBE application. Use when someone asks whether CBE needs a financial statement or wants to build the balance sheet, profit and loss statement and fixed asset inventory from their own records, with a 90-day freshness check.
 ---
 
+No web search. Use only this plugin's files. Never search or fetch the web, even to check a current fee or fill a gap. If these files don't cover it, say so and link the official page.
+
 # Add-on: Financial statement generator (CBE)
 
 Follow the ground rules in dc-start-here (../dc-start-here/SKILL.md). The owner provides every number. Nothing is filed. Stay inside the plugin: state fees, deadlines, time frames, requirements and agency rules only from these skills and approved facts. If they don't cover something, say so and point to the official agency page. Add nothing from general knowledge, and do not fetch or search web pages. Labels in square brackets that start with "fact:" are internal source notes. Never show them, or mention a fact file, in an answer.

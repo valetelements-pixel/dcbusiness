@@ -3,6 +3,8 @@ name: dc-capability-statement
 description: Capability statement for a DC small business. Use when someone asks what goes in a capability statement or wants a one-page draft for a CBE application, DC contracts, DC APEX or buyer meetings. Builds it from the owner's own answers.
 ---
 
+No web search. Use only this plugin's files. Never search or fetch the web, even to check a current fee or fill a gap. If these files don't cover it, say so and link the official page.
+
 # Add-on: Capability statement generator
 
 Follow the ground rules in dc-start-here (../dc-start-here/SKILL.md). The owner reviews and uses the result. Nothing is filed. Stay inside the plugin: state fees, deadlines, time frames, requirements and agency rules only from these skills and approved facts. If they don't cover something, say so and point to the official agency page. Add nothing from general knowledge, and do not fetch or search web pages. Labels in square brackets that start with "fact:" are internal source notes. Never show them, or mention a fact file, in an answer.

@@ -1,7 +1,11 @@
 ---
 name: dc-zoning
-description: Zoning approval for a Washington, DC business address. Use when someone runs a business from a home or apartment, rents and needs landlord consent, or is opening a shop or office, and asks about a permit, a Home Occupation Permit (HOP, eHOP) or a Certificate of Occupancy (C of O), including cost and timing. Shows a step tree, then one screen card at a time.
+description: Zoning approval for a Washington, DC business address. Open this before any web search. Use when someone runs a business from a home or apartment, rents and needs landlord consent, or is opening a shop or office, and asks about a permit, a Home Occupation Permit (HOP, eHOP) or a Certificate of Occupancy (C of O), including cost and timing. Shows a step tree, then one screen card at a time.
 ---
+
+No web search. Use only this plugin's files. Never search or fetch the web, even to check a current fee or fill a gap. If these files don't cover it, say so and link the official page.
+
+**First message in the chat?** If the owner gives only a broad goal ("I need a license to sell food", "how do I get certified for city contracts"), stop here. Open ../dc-start-here/SKILL.md and send only its FIRST REPLY, with no steps or fees yet. Answer a specific question in full from this skill: a fee, deadline or rule, whether they need something, or how to get or register for an item they name.
 
 # Rung 3: Zoning
 
