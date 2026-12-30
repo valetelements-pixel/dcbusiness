@@ -1,7 +1,11 @@
 ---
 name: dc-business-license
-description: DC Basic Business License (BBL). Use when someone asks whether they need a business license in DC, what it costs, what they need before applying, which category fits what they sell or do, or how to renew and what late renewal costs. Covers applying to DLCP in BOSS (boss.dc.gov).
+description: DC Basic Business License (BBL). Do not search the web with this. If someone only says they need a license to sell something, such as food, open dc-start-here instead. Use when someone asks whether they need a business license in DC, what it costs, what they need before applying, which category fits what they sell or do, or how to renew and what late renewal costs. Covers applying to DLCP in BOSS (boss.dc.gov).
 ---
+
+No web search. Use only this plugin's files. Never search or fetch the web, even to check a current fee or fill a gap. If these files don't cover it, say so and link the official page.
+
+**First message in the chat?** If the owner gives only a broad goal ("I need a license to sell food", "how do I get certified for city contracts"), stop here. Open ../dc-start-here/SKILL.md and send only its FIRST REPLY, with no steps or fees yet. Answer a specific question in full from this skill: a fee, deadline or rule, whether they need something, or how to get or register for an item they name.
 
 # Rung 5: Basic Business License
 

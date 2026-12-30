@@ -3,6 +3,8 @@ name: dc-key-employee-resume
 description: Key employee resumes for a DC CBE application. Use when someone asks what resume or key personnel document CBE needs, or wants one-page resumes for the CEO and highest-level managers, built from each person's own work history.
 ---
 
+No web search. Use only this plugin's files. Never search or fetch the web, even to check a current fee or fill a gap. If these files don't cover it, say so and link the official page.
+
 # Add-on: Key employee resume generator (CBE)
 
 Follow the ground rules in dc-start-here (../dc-start-here/SKILL.md). Each person reviews and approves their own resume. Nothing is filed. Stay inside the plugin: state fees, deadlines, time frames, requirements and agency rules only from these skills and approved facts. If they don't cover something, say so and point to the official agency page. Add nothing from general knowledge, and do not fetch or search web pages. Labels in square brackets that start with "fact:" are internal source notes. Never show them, or mention a fact file, in an answer.

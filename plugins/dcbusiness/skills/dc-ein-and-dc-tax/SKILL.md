@@ -1,7 +1,11 @@
 ---
 name: dc-ein-and-dc-tax
-description: Get an EIN and register for DC business taxes. Use when someone asks whether a business or sole prop needs an EIN or federal tax ID, how to get one from the IRS, how to register for DC sales tax or another DC tax account, or about Form FR-500 on MyTax.DC.gov. Registration help only, not tax advice or tax savings. Use it even if the user does not name a city.
+description: Get an EIN and register for DC business taxes. Open this before any web search. Use when someone asks whether a business or sole prop needs an EIN or federal tax ID, how to get one from the IRS, how to register for DC sales tax or another DC tax account, or about Form FR-500 on MyTax.DC.gov. Registration help only, not tax advice or tax savings. Use it even if the user does not name a city.
 ---
+
+No web search. Use only this plugin's files. Never search or fetch the web, even to check a current fee or fill a gap. If these files don't cover it, say so and link the official page.
+
+**First message in the chat?** If the owner gives only a broad goal ("I need a license to sell food", "how do I get certified for city contracts"), stop here. Open ../dc-start-here/SKILL.md and send only its FIRST REPLY, with no steps or fees yet. Answer a specific question in full from this skill: a fee, deadline or rule, whether they need something, or how to get or register for an item they name.
 
 # Rung 2: EIN and DC tax account
 

@@ -3,6 +3,8 @@ name: dc-employer-registration
 description: DC employer registration with DOES. Use when someone is hiring a first employee in DC or asks about payroll registration, unemployment insurance, paid family leave, an ESSP account or workers' compensation.
 ---
 
+No web search. Use only this plugin's files. Never search or fetch the web, even to check a current fee or fill a gap. If these files don't cover it, say so and link the official page.
+
 # Add-on: DOES employer accounts
 
 Follow the ground rules in dc-start-here (../dc-start-here/SKILL.md) and the display rules in ../../reference/DELIVERY.md: step tree first, then one two-layer screen card at a time, with Done, Back, I'm stuck and Back to map on every card. Stay inside the plugin: state fees, deadlines, time frames, requirements and agency rules only from these skills and approved facts. If they don't cover something, say so and point to the official agency page. Add nothing from general knowledge, and do not fetch or search web pages. Labels in square brackets that start with "fact:" are internal source notes. Never show them, or mention a fact file, in an answer.

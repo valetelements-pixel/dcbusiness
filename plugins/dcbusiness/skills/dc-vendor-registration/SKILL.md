@@ -3,6 +3,8 @@ name: dc-vendor-registration
 description: Register as a vendor with the DC government. Use when someone asks how to get bid notices, find or bid on DC contracts, or register in PASS, eSourcing, Ariba or DIFS, or how DC vendors handle invoices and payments. Explains which portal does what.
 ---
 
+No web search. Use only this plugin's files. Never search or fetch the web, even to check a current fee or fill a gap. If these files don't cover it, say so and link the official page.
+
 # Add-on: Register to do business with the District
 
 Follow the ground rules in dc-start-here (../dc-start-here/SKILL.md) and the display rules in ../../reference/DELIVERY.md: step tree first, then one two-layer screen card at a time, with Done, Back, I'm stuck and Back to map on every card. Stay inside the plugin: state fees, deadlines, time frames, requirements and agency rules only from these skills and approved facts. If they don't cover something, say so and point to the official agency page. Add nothing from general knowledge, and do not fetch or search web pages. Labels in square brackets that start with "fact:" are internal source notes. Never show them, or mention a fact file, in an answer.

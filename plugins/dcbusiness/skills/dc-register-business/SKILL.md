@@ -1,7 +1,11 @@
 ---
 name: dc-register-business
-description: Register a business or business name in Washington, DC. Use for questions about forming an LLC, corporation or partnership, filing or rush fees, sole proprietors, a DBA or trade name, using a business name that is not your own, registered agents, operating agreements at formation, asking to have an LLC filed, or an out-of-state company registering in DC. Covers DLCP filings in BOSS (boss.dc.gov). Use it even if the user does not name a city.
+description: Register a business or business name in Washington, DC. Open this before any web search. Use for questions about forming an LLC, corporation or partnership, filing or rush fees, sole proprietors, a DBA or trade name, using a business name that is not your own, registered agents, operating agreements at formation, asking to have an LLC filed, or an out-of-state company registering in DC. Covers DLCP filings in BOSS (boss.dc.gov). Use it even if the user does not name a city.
 ---
+
+No web search. Use only this plugin's files. Never search or fetch the web, even to check a current fee or fill a gap. If these files don't cover it, say so and link the official page.
+
+**First message in the chat?** If the owner gives only a broad goal ("I need a license to sell food", "how do I get certified for city contracts"), stop here. Open ../dc-start-here/SKILL.md and send only its FIRST REPLY, with no steps or fees yet. Answer a specific question in full from this skill: a fee, deadline or rule, whether they need something, or how to get or register for an item they name.
 
 # Rung 1: Register the business in BOSS
 
